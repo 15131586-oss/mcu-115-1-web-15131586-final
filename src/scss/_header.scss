@@ -8,18 +8,50 @@ header {
     height: 4rem;
     margin: 0px auto;
 
-    padding-left: 2rem;
-    padding-right: 2rem;
+    .header-inner {
+      height: 4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
 
-    display: flex;
-    align-items: center;
+      padding-left: 2rem;
+      padding-right: 2rem;
 
-    .site-title {
-      margin: 0px;
-      font-size: 1.25rem;
-      font-weight: 700;
-      line-height: 1.75rem;
-      color: #137fec;
+      .header-brand,
+      .header-actions {
+        display: flex;
+        align-items: center;
+
+        &.header-brand {
+          gap: 2rem;
+        }
+
+        &.header-actions {
+          gap: 0.5rem;
+        }
+      }
+
+      .site-title {
+        margin: 0px;
+        font-size: 1.25rem;
+        font-weight: 700;
+        line-height: 1.75rem;
+        color: #137fec;
+
+        nav {
+          display: flex;
+          gap: 1.5rem;
+
+          a {
+            color: #4b5563;
+            text-decoration: inherit;
+
+            &:hover {
+              color: #137fec;
+            }
+          }
+        }
+      }
     }
   }
 }
