@@ -8,7 +8,7 @@ section .main {
 }
 
 header {
-  border-bottom: solid 1px #e5e7eb;
+  border-bottom: solid 1px var(--border-color);
 }
 header .container {
   width: 100%;
@@ -43,18 +43,33 @@ header .container .header-inner .site-title {
   font-size: 1.25rem;
   font-weight: 700;
   line-height: 1.75rem;
-  color: #137fec;
+  color: var(--primary-color);
 }
 header .container .header-inner .site-title nav {
   display: flex;
   gap: 1.5rem;
 }
 header .container .header-inner .site-title nav a {
-  color: #4b5563;
+  color: var(--text-color);
   text-decoration: inherit;
 }
 header .container .header-inner .site-title nav a:hover {
-  color: #137fec;
+  color: var(--primary-color);
+}
+header .container .header-inner .site-title nav a button {
+  border-top-right-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+  padding: 0.5rem;
+  border: none;
+  background-color: var(--gray-color-100);
+  cursor: pointer;
+}
+
+:root {
+  --primary-color: #137fec;
+  --text-color: #4b5563;
+  --border-color: #e5e7eb;
+  --gray-color-100: #f3f4f6;
 }
 
 html,
